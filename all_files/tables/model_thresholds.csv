@@ -1,0 +1,5 @@
+Model,Threshold
+ResNet50,0.5387963
+DenseNet121,0.49975753
+Swin-T,0.558685
+ConvNeXt-Tiny,0.41946185
