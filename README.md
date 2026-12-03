@@ -1,4 +1,5 @@
-# ML4H 2026 Submission
+# When Aggregate AUROC Is Not Enough: Demographic
+Subgroup Auditing of Glaucoma Classifiers
 
 Repository contents are organized as follows:
 
